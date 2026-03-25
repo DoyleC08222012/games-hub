@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unblocked Games Hub</title>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  color: white;
+  margin: 0;
+}
+header {
+  background: #020617;
+  padding: 20px;
+  text-align: center;
+  font-size: 28px;
+  font-weight: bold;
+}
+.container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+.card {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 16px;
+  text-align: center;
+  transition: transform 0.2s ease;
+}
+.card:hover {
+  transform: scale(1.05);
+}
+.card a {
+  text-decoration: none;
+  color: white;
+  font-size: 18px;
+}
+footer {
+  text-align: center;
+  padding: 10px;
+  background: #020617;
+}
+</style>
+</head>
+<body>
+<header>
+🎮 Unblocked Games Hub
+</header>
+
+<div class="container">
+  <div class="card"><a href="https://example.com">Game 1</a></div>
+  <div class="card"><a href="https://example.com">Game 2</a></div>
+  <div class="card"><a href="https://example.com">Game 3</a></div>
+  <div class="card"><a href="https://example.com">Game 4</a></div>
+  <div class="card"><a href="https://example.com">Game 5</a></div>
+  <div class="card"><a href="https://example.com">Game 6</a></div>
+</div>
+
+<footer>
+Made with HTML 💻
+</footer>
+</body>
+</html>
+<div class="card"><a href="https://example.com">Game 1</a></div>
+<div class="card"><a href="https://examplegame.com">Slope</a></div>
